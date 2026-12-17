@@ -1,3 +1,11 @@
+rising-ia (1.2.3) trixie; urgency=medium
+
+  * Licencia: el código pasa de GPL-2.0+ a GPL-3.0-or-later. Se
+    actualiza debian/copyright, se agrega el archivo LICENSE y el
+    encabezado SPDX en el script. Sin cambios de comportamiento.
+
+ -- Francisco Galaso <franciscogalaso@rising-arrow.com>  Wed, 16 Dec 2026 23:50:00 -0300
+ 
 rising-ia (1.2.2) trixie; urgency=medium
 
   * Fix: la ventana principal (ViewInicio) no podía achicarse en vertical,
